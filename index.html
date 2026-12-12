@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Cinematic Neon Portfolio</title>
+    <!-- FontAwesome for Social & UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Google Fonts: Orbitron (Futuristic) & Rajdhani (Clean Tech) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Cinematic Neon Motion Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Ambient Neon Depth Glows -->
+    <div class="bg-orb orb-cyan"></div>
+    <div class="bg-orb orb-magenta"></div>
+    <div class="bg-orb orb-purple"></div>
+
+    <!-- Custom Dot Cursor & Touch Trail -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">DEV<span class="neon-cyan">.3D</span></div>
+        <ul class="nav-links">
+            <li><a href="#personal">Profile</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- 1. Personal Details Section -->
+        <section id="personal" class="section">
+            <div class="tilt-card hero-card" data-tilt>
+                <div class="card-glow"></div>
+                <div class="hero-content">
+                    <div class="avatar-frame">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80" alt="Profile Avatar">
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <div class="hero-info">
+                        <span class="badge neon-border-cyan">SYSTEM ONLINE // PORTFOLIO 2026</span>
+                        <h1 class="glitch-title">ALEXANDER <span class="neon-magenta">VANCE</span></h1>
+                        <h2 class="role-title">B.Tech Computer Science & Engineering <span class="neon-cyan">|</span> Full-Stack & AI Developer</h2>
+                        <p class="bio">
+                            Passionate software engineer specializing in scalable web architectures, database systems, and intelligent applications. Turning complex logic into cinematic digital experiences.
+                        </p>
+                        <div class="personal-grid">
+                            <div class="p-item"><i class="fas fa-location-dot neon-cyan"></i> Andhra Pradesh, India</div>
+                            <div class="p-item"><i class="fas fa-calendar neon-magenta"></i> DOB: 14 Aug 2005</div>
+                            <div class="p-item"><i class="fas fa-language neon-green"></i> English, Telugu, Hindi</div>
+                            <div class="p-item"><i class="fas fa-circle-check neon-cyan"></i> Open to Opportunities</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Educational Details with Digital Percentages & Certificate Images -->
+        <section id="education" class="section">
+            <h2 class="section-heading">EDUCATIONAL <span class="neon-cyan">MATRIX</span></h2>
+            <div class="grid-3">
+                
+                <!-- B.Tech -->
+                <div class="tilt-card edu-card" data-tilt>
+                    <div class="edu-header">
+                        <span class="year neon-cyan">2023 – 2027</span>
+                        <h3>B.Tech in Computer Science</h3>
+                        <p class="institution">Institute of Technology & Sciences</p>
+                    </div>
+                    <div class="digital-meter">
+                        <div class="meter-label">
+                            <span>AGGREGATE SCORE</span>
+                            <span class="counter neon-cyan" data-target="88.4">0</span>%
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill cyan-fill" data-width="88.4%"></div>
+                        </div>
+                    </div>
+                    <div class="cert-preview" onclick="openModal('https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=800&q=80', 'B.Tech Academic Transcript')">
+                        <img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=500&q=60" alt="B.Tech Marksheet">
+                        <div class="cert-overlay"><i class="fas fa-expand"></i> View Marksheet</div>
+                    </div>
+                </div>
+
+                <!-- Class XII -->
+                <div class="tilt-card edu-card" data-tilt>
+                    <div class="edu-header">
+                        <span class="year neon-magenta">2021 – 2023</span>
+                        <h3>Higher Secondary (Class XII)</h3>
+                        <p class="institution">State Board of Intermediate Education (MPC)</p>
+                    </div>
+                    <div class="digital-meter">
+                        <div class="meter-label">
+                            <span>DIGITAL PERCENTAGE</span>
+                            <span class="counter neon-magenta" data-target="94.2">0</span>%
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill magenta-fill" data-width="94.2%"></div>
+                        </div>
+                    </div>
+                    <div class="cert-preview" onclick="openModal('https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=800&q=80', 'Class XII Board Certificate')">
+                        <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=500&q=60" alt="Class XII Certificate">
+                        <div class="cert-overlay"><i class="fas fa-expand"></i> View Certificate</div>
+                    </div>
+                </div>
+
+                <!-- Class X -->
+                <div class="tilt-card edu-card" data-tilt>
+                    <div class="edu-header">
+                        <span class="year neon-green">2020 – 2021</span>
+                        <h3>Secondary School (Class X)</h3>
+                        <p class="institution">Board of Secondary Education</p>
+                    </div>
+                    <div class="digital-meter">
+                        <div class="meter-label">
+                            <span>DIGITAL PERCENTAGE</span>
+                            <span class="counter neon-green" data-target="96.8">0</span>%
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill green-fill" data-width="96.8%"></div>
+                        </div>
+                    </div>
+                    <div class="cert-preview" onclick="openModal('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80', 'Class X SSC Certificate')">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=500&q=60" alt="Class X Certificate">
+                        <div class="cert-overlay"><i class="fas fa-expand"></i> View Certificate</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Online Certifications with Images -->
+        <section id="certifications" class="section">
+            <h2 class="section-heading">ONLINE <span class="neon-magenta">CERTIFICATIONS</span></h2>
+            <div class="grid-3">
+                
+                <div class="tilt-card cert-card" data-tilt>
+                    <div class="cert-img-box" onclick="openModal('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80', 'Cybersecurity Fundamentals Certification')">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=60" alt="Cybersecurity Cert">
+                        <span class="cert-tag neon-cyan">VERIFIED</span>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Cybersecurity & Network Defense</h3>
+                        <p>Issued by Cisco Networking Academy • 2026</p>
+                    </div>
+                </div>
+
+                <div class="tilt-card cert-card" data-tilt>
+                    <div class="cert-img-box" onclick="openModal('https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80', 'Machine Learning & AI Ethics Certificate')">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=500&q=60" alt="AI Cert">
+                        <span class="cert-tag neon-magenta">VERIFIED</span>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Machine Learning & Data Bias Mitigation</h3>
+                        <p>Issued by Coursera / Stanford Online • 2026</p>
+                    </div>
+                </div>
+
+                <div class="tilt-card cert-card" data-tilt>
+                    <div class="cert-img-box" onclick="openModal('https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=800&q=80', 'Full-Stack Java & DBMS Certificate')">
+                        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=500&q=60" alt="Java DBMS Cert">
+                        <span class="cert-tag neon-green">VERIFIED</span>
+                    </div>
+                    <div class="cert-body">
+                        <h3>Java Enterprise & SQL Database Systems</h3>
+                        <p>Issued by Oracle Academy • 2025</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-heading">TECHNICAL <span class="neon-green">ARSENAL</span></h2>
+            <div class="grid-4">
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fab fa-java skill-icon neon-cyan"></i>
+                    <h3>Java & JDBC</h3>
+                    <p>OOP, Multithreading, Backend APIs</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fas fa-database skill-icon neon-magenta"></i>
+                    <h3>SQL & PL/SQL</h3>
+                    <p>Schema Design, Triggers, Normalization</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fab fa-js skill-icon neon-green"></i>
+                    <h3>HTML / CSS / JS</h3>
+                    <p>3D Web Motion, Responsive UI</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fab fa-python skill-icon neon-cyan"></i>
+                    <h3>Python & AI</h3>
+                    <p>Data Structures, ML Pipelines</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fas fa-network-wired skill-icon neon-magenta"></i>
+                    <h3>Computer Networks</h3>
+                    <p>TCP/IP, Routing, Network Security</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fas fa-microchip skill-icon neon-green"></i>
+                    <h3>Operating Systems</h3>
+                    <p>Process Scheduling, Memory Mgmt</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fas fa-diagram-project skill-icon neon-cyan"></i>
+                    <h3>Software Eng. & OOAD</h3>
+                    <p>SRS Docs, UML & ER Modeling</p>
+                </div>
+                <div class="tilt-card skill-card" data-tilt>
+                    <i class="fab fa-git-alt skill-icon neon-magenta"></i>
+                    <h3>Git & Linux</h3>
+                    <p>Version Control, Shell Scripting</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-heading">FEATURED <span class="neon-cyan">PROJECTS</span></h2>
+            <div class="grid-2">
+                
+                <div class="tilt-card project-card" data-tilt>
+                    <div class="project-top">
+                        <span class="project-num neon-cyan">01</span>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Live Demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>School Bus Attendance Tracker</h3>
+                    <p>Real-time student boarding and exit logging system complete with SRS documentation, ER diagrams, normalized relational database schemas, and SQL (DDL/DML/DQL/DCL) triggers.</p>
+                    <div class="tech-tags">
+                        <span>SQL / PL-SQL</span>
+                        <span>Java JDBC</span>
+                        <span>ER Modeling</span>
+                    </div>
+                </div>
+
+                <div class="tilt-card project-card" data-tilt>
+                    <div class="project-top">
+                        <span class="project-num neon-magenta">02</span>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Live Demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>AI Bias Detection & Mitigation Engine</h3>
+                    <p>Analytical pipeline that audits machine learning training datasets for demographic skew and applies re-weighting algorithms to improve fairness metrics.</p>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>Scikit-Learn</span>
+                        <span>Data Analytics</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Internship Section -->
+        <section id="internship" class="section">
+            <h2 class="section-heading">EXPERIENCE & <span class="neon-magenta">INTERNSHIP</span></h2>
+            <div class="tilt-card intern-card" data-tilt>
+                <div class="intern-badge neon-border-magenta">SUMMER INTERNSHIP // 2026</div>
+                <div class="intern-header">
+                    <div>
+                        <h3>Software Development & Database Intern</h3>
+                        <h4 class="neon-cyan">Nexus Cloud Solutions Pvt. Ltd.</h4>
+                    </div>
+                    <span class="intern-date">May 2026 – July 2026</span>
+                </div>
+                <ul class="intern-list">
+                    <li>Engineered automated SQL reporting queries and optimized database indexing, reducing query execution latency by 32%.</li>
+                    <li>Collaborated on backend Java modules and authored technical SRS & API documentation for internal enterprise tools.</li>
+                    <li>Implemented role-based access control (DCL) and data validation protocols across staging environments.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 7. Contact Details Section -->
+        <section id="contact" class="section">
+            <h2 class="section-heading">ESTABLISH <span class="neon-green">CONNECTION</span></h2>
+            <div class="grid-4 contact-grid">
+                
+                <a href="https://wa.me/919876543210" target="_blank" class="tilt-card contact-card whatsapp" data-tilt>
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>+91 98765 43210</p>
+                </a>
+
+                <a href="https://instagram.com/yourusername" target="_blank" class="tilt-card contact-card instagram" data-tilt>
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@alexvance.dev</p>
+                </a>
+
+                <a href="mailto:alex.vance@example.com" class="tilt-card contact-card email" data-tilt>
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>alex.vance@example.com</p>
+                </a>
+
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="tilt-card contact-card linkedin" data-tilt>
+                    <i class="fab fa-linkedin-in"></i>
+                    <h3>LinkedIn</h3>
+                    <p>in/alexander-vance</p>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ALEXANDER VANCE // CRAFTED IN 3D NEON MOTION</p>
+    </footer>
+
+    <!-- Certificate Image Lightbox Modal -->
+    <div id="cert-modal" class="modal" onclick="closeModal()">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content-box" onclick="event.stopPropagation()">
+            <img id="modal-img" src="" alt="Certificate Preview">
+            <p id="modal-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
